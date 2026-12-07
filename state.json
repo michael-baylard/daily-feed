@@ -1,5 +1,5 @@
 {
-  "last_run_day": "2026-12-06",
+  "last_run_day": "2026-12-07",
   "hashes": {},
   "seen_ids": [
     "1825727806711155",
@@ -69,9 +69,11 @@
     "https://www.espn.com/nfl/story/_/id/50679432/bears-jeffery-simmons-change-way-communicates",
     "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
     "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+    "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
     "https://www.espn.com/soccer/story/_/id/50583024/millwall-discriminatory-chanting-stadium-closure",
     "https://www.espn.com/soccer/story/_/id/50684509/dutch-fa-women-national-team-racist-language-2017",
     "https://www.espn.com/video/clip/_/id/50654606/is-sam-roush-worth-picking-waiver-wire-week",
+    "https://www.espn.com/video/clip/_/id/50715762/odunze-emerged-one-better-big-play-threats-nfl",
     "https://www.espn.com/watch/player/_/id/1ce70089-78f1-41a2-a958-0b8cd3de5aa5",
     "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
     "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
@@ -81,6 +83,7 @@
   "seen_titles": [
     "Anti-Cheat Measures and Servers",
     "Bears TE Colston Loveland exits win over Lions with knee injury",
+    "Bears find way to 'crack the code' in seventh straight win",
     "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
     "Bears' Jeffery Simmons: Business as usual with communication along D-line",
     "Bears' Johnson has no plan to stop using Swift in run game despite costly fumbles",
@@ -101,12 +104,13 @@
     "Sources: Bears' Colston Loveland awaiting second opinion on knee",
     "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
     "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
-    "Update"
+    "Update",
+    "Yates: Odunze has emerged as one of the better big play threats in the NFL"
   ],
   "twitch_titles": {
-    "tfue": "Hungover Beaming"
+    "tfue": "WIPE DAY!!! FROM RAGS TO RICHES"
   },
   "twitch_posts": {
-    "tfue": "2026-12-07T00:36:40.169615+00:00"
+    "tfue": "2026-12-07T21:44:34.825099+00:00"
   }
 }

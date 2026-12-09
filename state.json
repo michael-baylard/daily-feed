@@ -1,5 +1,5 @@
 {
-  "last_run_day": "2026-12-08",
+  "last_run_day": "2026-12-09",
   "hashes": {},
   "seen_ids": [
     "1825727806711155",
@@ -47,6 +47,7 @@
     "1851095567578528",
     "http://www.espn.com/nfl/preview?gameId=401873072",
     "http://www.espn.com/nfl/preview?gameId=401873074",
+    "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
     "https://www.espn.com/nfl/draft2027/story/_/id/50182998/2027-nfl-draft-rankings-kiper-big-board-top-prospects",
     "https://www.espn.com/nfl/story/_/id/50505407/bears-rb-kyle-monangai-says-track-return-sunday",
     "https://www.espn.com/nfl/story/_/id/50515291/bears-caleb-williams-moved-4-interception-game-frustration-lingers",
@@ -70,7 +71,10 @@
     "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
     "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
     "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
+    "https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract",
     "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+    "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
+    "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
     "https://www.espn.com/soccer/story/_/id/50583024/millwall-discriminatory-chanting-stadium-closure",
     "https://www.espn.com/soccer/story/_/id/50684509/dutch-fa-women-national-team-racist-language-2017",
     "https://www.espn.com/video/clip/_/id/50654606/is-sam-roush-worth-picking-waiver-wire-week",
@@ -82,8 +86,11 @@
     "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
   ],
   "seen_titles": [
+    "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13",
     "Anti-Cheat Measures and Servers",
+    "Bears CB Jaylon Johnson finding his groove at perfect time",
     "Bears TE Colston Loveland exits win over Lions with knee injury",
+    "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
     "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
     "Bears find way to 'crack the code' in seventh straight win",
     "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
@@ -96,6 +103,7 @@
     "Chicago Bears vs. Detroit Lions",
     "CircoLoco Records Presents Vice City Dreamin\u2019",
     "Dutch FA 'deeply dismayed' by racist language made online in 2017",
+    "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
     "Has Puka Nacua played his final snaps in a Rams uniform?",
     "How Jeffery Simmons changed the Bears' defensive identity",
     "Is Sam Roush worth picking up off the waiver wire this week?",
@@ -113,6 +121,6 @@
     "tfue": "NEW DAY NEW SERVER"
   },
   "twitch_posts": {
-    "tfue": "2026-12-09T20:37:58.070917+00:00"
+    "tfue": "2026-12-09T21:40:09.728378+00:00"
   }
 }

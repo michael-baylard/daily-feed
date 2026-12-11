@@ -1,5 +1,5 @@
 {
-  "last_run_day": "2026-12-10",
+  "last_run_day": "2026-12-11",
   "hashes": {},
   "seen_ids": [
     "1825727806711155",
@@ -46,6 +46,7 @@
     "1850460853003599",
     "1851095567578528",
     "1851729137113431",
+    "1851729137119017",
     "http://www.espn.com/nfl/preview?gameId=401873072",
     "http://www.espn.com/nfl/preview?gameId=401873074",
     "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
@@ -83,6 +84,7 @@
     "https://www.espn.com/video/clip/_/id/50654606/is-sam-roush-worth-picking-waiver-wire-week",
     "https://www.espn.com/video/clip/_/id/50715762/odunze-emerged-one-better-big-play-threats-nfl",
     "https://www.espn.com/video/clip/_/id/50742444/mike-clay-lays-reservations-luther-burden-iii",
+    "https://www.espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
     "https://www.espn.com/watch/player/_/id/1ce70089-78f1-41a2-a958-0b8cd3de5aa5",
     "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
     "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
@@ -110,6 +112,7 @@
     "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
     "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
     "Has Puka Nacua played his final snaps in a Rams uniform?",
+    "Hotfix",
     "How Jeffery Simmons changed the Bears' defensive identity",
     "Is Sam Roush worth picking up off the waiver wire this week?",
     "Mike Clay lays out his reservations for Luther Burden III",
@@ -121,6 +124,7 @@
     "Sources: Bears' Colston Loveland awaiting second opinion on knee",
     "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
     "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
+    "Stephen A.: 'I believe in Caleb Williams against anybody'",
     "Update",
     "Yates: Odunze has emerged as one of the better big play threats in the NFL"
   ],
@@ -128,6 +132,6 @@
     "tfue": "SOLO WIPE"
   },
   "twitch_posts": {
-    "tfue": "2026-12-11T20:43:09.396096+00:00"
+    "tfue": "2026-12-11T22:22:17.824804+00:00"
   }
 }
